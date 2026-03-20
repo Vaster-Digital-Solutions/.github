@@ -1,5 +1,3 @@
-# .github
-
 # Vaster Digital Solutions Repo
 
 Vaster Digital Solutions is a creative and technical digital solutions company focused on building modern, high-quality digital products for growing businesses.
